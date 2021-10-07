@@ -10,7 +10,7 @@ By definition, an AI is a smart computer or algorithm that can perform cognitive
 
 Those different examples are scratching the surface on how AI can work toward a more inclusive and easy daily life for people with disabilities.
 
-Big companies, such as Microsoft for instance, are tackling the challenge and want to explore the different possibilities AI could provide on this topic. With "[a program called "AI for Accessibility"](https://www.pbs.org/wgbh/nova/article/people-with-disabilities-use-ai-to-improve-their-lives/)", Microsoft invested $25 Millions in 2019 with the goal to "include more AI in the company and giving out grants to others who want to build tools for disabled communities" (pbs.com).
+Big companies, such as Microsoft for instance, are tackling the challenge and want to explore the different possibilities AI could provide on this topic. With "a program called ["AI for Accessibility"](https://www.pbs.org/wgbh/nova/article/people-with-disabilities-use-ai-to-improve-their-lives/)", Microsoft invested $25 Millions in 2019 with the goal to "include more AI in the company and giving out grants to others who want to build tools for disabled communities" (pbs.com).
 
 Artificial Intelligence is implemented in our daily lives to (supposedly) make it easier, and for people with disabilities, it can definitely increase their communication, give them higher accessibility, and a more independent living situation with for instance "voice-operated technology" controlling houses to "turn on/off lights, regulates the heat or airconditioning, and even turns the stove on and off" ([Plat AI](https://plat.ai/blog/how-can-artificial-intelligence-help-people-with-disabilities))
 
