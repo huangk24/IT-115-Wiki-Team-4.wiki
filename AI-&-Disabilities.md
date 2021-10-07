@@ -13,7 +13,8 @@ Those different examples are scratching the surface on how AI can work toward a 
 Big companies, such as Microsoft for instance, are tackling the challenge and want to explore the different possibilities AI could provide on this topic. With "[a program called "AI for Accessibility"](https://www.pbs.org/wgbh/nova/article/people-with-disabilities-use-ai-to-improve-their-lives/)", Microsoft invested $25 Millions in 2019 with the goal to 
 
 
- 
+Helene Liobard. 
+
 Sources:
 * inclusivecitymaker.com, consulted 10/07/2021, https://www.inclusivecitymaker.com/artificial-intelligence-accessibility-examples-technology-serves-people-disabilities/
 * www.pbs.org, consulted 10/07/2021, https://www.pbs.org/wgbh/nova/article/people-with-disabilities-use-ai-to-improve-their-lives/
