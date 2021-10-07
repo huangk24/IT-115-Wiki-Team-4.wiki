@@ -1,1 +1,3 @@
 # Ai in Amazon Go Cashier-less Service
+
+On January 22, 2018, the first Amazon Go store was opened in downtown Seattle, which was a completely new shopping experience for people because there is no cashier or register in the store, and customers basically take what they want and just walk out of the store. Amazon calls this "Just Walk Out" experience, and there are many Artificial Intellgence (AI) technology is used in order to accomplish this cashier-less experience. 
