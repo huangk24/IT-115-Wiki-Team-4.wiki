@@ -16,3 +16,4 @@ Big companies, such as Microsoft for instance, are tackling the challenge and wa
  
 Sources:
 * inclusivecitymaker.com, consulted 10/07/2021, https://www.inclusivecitymaker.com/artificial-intelligence-accessibility-examples-technology-serves-people-disabilities/
+* www.pbs.org, consulted 10/07/2021, https://www.pbs.org/wgbh/nova/article/people-with-disabilities-use-ai-to-improve-their-lives/
