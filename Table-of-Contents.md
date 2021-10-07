@@ -1,2 +1,3 @@
-# * Table of Contents
-* 
+# Table of Contents
+* AI & Disabilities
+* AI in Sports
