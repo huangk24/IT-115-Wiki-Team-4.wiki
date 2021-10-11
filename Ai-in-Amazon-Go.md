@@ -13,4 +13,4 @@ Once customers are inside the store, they will be able to shop around just like 
 
 According to an article by **_Towards Data Science_**, there were 6 core problems they solved by using Artificial Intelligence technologies.
 
-**Sensor Fusion: ** Use multiple sensors/cameras to gather data for each individual customer and make more accurate analysis. 
+**Sensor Fusion:** Use multiple sensors/cameras to gather data for each individual customer and make more accurate analysis. 
