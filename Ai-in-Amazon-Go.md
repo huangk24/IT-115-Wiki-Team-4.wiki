@@ -4,6 +4,9 @@ On January 22, 2018, the first Amazon Go store was opened in downtown Seattle, w
 
 ## How does Amazon Go work?
 
-In order to get into one of the Amazon Go stores, customers need to download an app that is specifically designed for Amazon Go. Once users connect their account with the app, they can enter the store with a QR code that is unique to them and multiple customers can get into the store by scanning the same QR code.
+In order to get into one of the Amazon Go stores, customers need to download an app that is specifically designed for Amazon Go. Once users connect their account with the app, they can enter the store with a QR code that is unique to them.
+> **Note:** multiple customers can get into the store by scanning the same QR code.
 
 Once customers are inside the store, they will be able to shop around just like every other grocery store with one exception that - they can pack products they want to purchase directly into their bags! The best parts of shopping at Amazon Go happens at the end, where customers can just walk out of the store and no need for waiting in front of the register line!
+
+## AI behind the "Just Walk Out" technology
