@@ -1,3 +1,3 @@
 # What are the disadvantages of AI ?
 
-AI (artificial intelligence) often accumulates high praise by being able to make humans lives easier. We use it everyday life from talking asking Siri for directions to having a robovac.
+AI (artificial intelligence) often accumulates high praise by being able to make humans lives easier. We use it everyday life from talking asking Siri for directions to having a robovac to clean our floors. AI is useful in various ways for the world we live in today. The digital world makes things more accessible to us as humans. However, too much accessibility can also cause hinderances. 
