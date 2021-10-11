@@ -25,3 +25,10 @@ According to an article by **_Towards Data Science_**, there were 6 core problem
 
 **Activity Analysis:** Detect the movement of each customer to identify if they are trying to pick a particular item or return it back to the shell.
 
+_Created by Kai_
+
+## Sources:
+
+* Analytics India Mag, consulted 10/10/2021, https://analyticsindiamag.com/understanding-ai-behind-amazon-go/
+* Towards Data Science, consulted 10/10/2021, https://towardsdatascience.com/how-the-amazon-go-store-works-a-deep-dive-3fde9d9939e9
+* Fritz.AI, consulted 10/10/2021, https://www.fritz.ai/pose-estimation/
