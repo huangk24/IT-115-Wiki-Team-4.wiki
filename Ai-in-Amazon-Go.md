@@ -13,4 +13,15 @@ Once customers are inside the store, they will be able to shop around just like 
 
 According to an article by **_Towards Data Science_**, there were 6 core problems they solved by using Artificial Intelligence technologies.
 
-**Sensor Fusion:** Use multiple sensors/cameras to gather data for each individual customer and make more accurate analysis. 
+**Sensor Fusion:** Use multiple sensors/cameras to gather data for each individual customer and make more accurate analyses. 
+
+**Calibration:** How each sensor/camera knows where it is located in the store.
+
+**Person Detection:** Keep track of each individual customer while they are in the store.
+
+**Object Recognition:** Distinguish and identify each item that is picked by customers.
+
+**Pose Estimation:** Using computer vision to predict and track where a customer is located in the store.
+
+**Activity Analysis:** Detect the movement of each customer to identify if they are trying to pick a particular item or return it back to the shell.
+
