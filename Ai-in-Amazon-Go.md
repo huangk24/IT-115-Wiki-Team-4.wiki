@@ -10,3 +10,8 @@ In order to get into one of the Amazon Go stores, customers need to download an 
 Once customers are inside the store, they will be able to shop around just like every other grocery store with one exception that - they can pack products they want to purchase directly into their bags! The best parts of shopping at Amazon Go happens at the end, where customers can just walk out of the store and no need for waiting in front of the register line!
 
 ## AI behind the "Just Walk Out" technology
+
+According to an article by **_Towards Data Science_**, there were 6 core problems they solved by using Artificial Intelligence technologies.
+
+### Sensor Fusion
+Use multiple sensors/cameras to gather data for each individual customer and make more accurate analysis. 
