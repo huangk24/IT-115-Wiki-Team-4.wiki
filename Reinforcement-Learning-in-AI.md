@@ -39,7 +39,7 @@ Rising issues using this method of learning:
 
 Reinforcement learning mimics human learning mechanisms that help shape our current actions (state) and decision-making (policy) as humans. We gain feedback through experiencing the world through an array of positive and negative experiences (credit assignment). Like Ai’s in reinforcement learning, we could exploit our current situation for our benefit or explore the environment for a better policy at the cost of time. We are getting one step closer to developing an AI that can finally beat Allen Turing’s imitation game.
 
-### Sources
+## Sources
 
 What is reinforcement learning? The complete guide, Accessed 10/07/2021
 [https://deepsense.ai/what-is-reinforcement-learning-the-complete-guide/](https://deepsense.ai/what-is-reinforcement-learning-the-complete-guide/)
