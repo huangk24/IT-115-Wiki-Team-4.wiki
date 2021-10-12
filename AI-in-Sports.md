@@ -27,6 +27,13 @@ Perhaps the most important of these examples is player health and training. Usin
 
 Advertising and broadcasting can use AI assistance to determine the best camera angles, use viewer demographics to decide best advertisements, and help change live sports betting.
 
+***
+
+## Conclusion
+
+***
+
+
 These examples are just scratching the surface of what we will be able to do with AI in sports. Sports journalism, advertising, training, scouting, etc., will only advance further as we discover more and more through AI. In the sports world where monetization and business is a priority, it will continue to grow. The prediction and tracking capabilities can exceed what humans are capable of on their own, as well as, automate those things allowing people to work on the next thing.
 
 ***
