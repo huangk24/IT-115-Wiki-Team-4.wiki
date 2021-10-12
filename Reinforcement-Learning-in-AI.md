@@ -5,7 +5,7 @@ Before understanding the techniques used in reinforcement learning, we must unde
 
 ## What is AI or Machine Learning?
 
-Allen Turing, pioneer in artificial intelegence, gave early concepts of AI by imagining of “...a machine that can learn through experience”. With this idea in mind, he concluded “possibility of letting the machine alter its own instructions provides the mechanism for this”.
+Alan Turing, pioneer in artificial intelegence, gave early concepts of AI by imagining of “...a machine that can learn through experience”. With this idea in mind, he concluded “possibility of letting the machine alter its own instructions provides the mechanism for this”.
 
 Machine learning, a form of AI, is a machine (or software) that can manipulate its own programing to improve its performance on a task based on input data provided.
 
