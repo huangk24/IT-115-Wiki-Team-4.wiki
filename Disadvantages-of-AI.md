@@ -14,6 +14,8 @@ AI-based machines cost more to build due to the complexity of its's engineering.
 
 With hundreds of ways to utilize AI to a persons advantage, disadvantages could go unnoticed or fly under the radar. People should take into accountability the ways AI can help provide for humans, but also how it can harm the impact humans have in society. The pros outweigh the cons at the moment. The best thing for people to do is learn to adapt to ever changing digital world or become obsolete. 
 
+Created by **Kelsey Patterson**
+
 Sources:
 
 Advantages and Disadvantages of Artificial Intelligence, Nikita Duggal, Last Updated September 24, 2021 https://www.simplilearn.com/advantages-and-disadvantages-of-artificial-intelligence-article 
