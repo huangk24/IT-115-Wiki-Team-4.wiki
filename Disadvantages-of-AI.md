@@ -9,3 +9,7 @@ AI (artificial intelligence) often accumulates high praise by being able to make
 * No Ethics
 
 AI-based machines cost more to build due to the complexity of its's engineering. It has hardware and software requirements that it needs and updates on software are usually costly. Though AI can learn with the use of algorithms, AI can not think outside of its data box. There will be an increase in unemployment by humans being replaced by robots and artificial intelligence machines. Jobs like accountants, couriers, doctors, and benefits managers. The loss of jobs could cripple the economy. Like all things in nature, humans take the paths of least resistance. By having AI in everyday life being obtainable to carry out tasks humans usually carry out will create more laziness in humans. Just think about it. We have went from brooms, to vacuum cleaners, robovacs in less than 100 years. Everyday activities that used to help people get active in their are now being replaced with a robot or automatic service. Like creativity, AI lacks another human characteristic in ethics and morality. 
+
+## Conclusion
+
+With hundreds of ways to utilize AI to a persons advantage, disadvantages could go unnoticed or fly under the radar. People should take into accountability the ways AI can help provide for humans, but also how it can harm the impact humans have in society. The pros outweigh the cons at the moment. The best thing for people to do is learn to adapt to ever changing digital world or become obsolete. 
