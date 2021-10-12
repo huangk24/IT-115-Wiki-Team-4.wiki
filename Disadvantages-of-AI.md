@@ -16,6 +16,6 @@ With hundreds of ways to utilize AI to a persons advantage, disadvantages could 
 
 Sources:
 
-Advantages and Disadvantages of Artificial Intelligence, https://www.simplilearn.com/advantages-and-disadvantages-of-artificial-intelligence-article 
+Advantages and Disadvantages of Artificial Intelligence, Nikita Duggal, Last Updated September 24, 2021 https://www.simplilearn.com/advantages-and-disadvantages-of-artificial-intelligence-article 
 
-15 Jobs That Artificial Intelligence Will Replace and 15 Jobs That it Won't, https://startup.info/15-jobs-that-artificial-intelligence-robots-will-replace-and-15-that-wont/
+15 Jobs That Artificial Intelligence Will Replace and 15 Jobs That it Won't, Purity Muriuki, Published March 6, 2021 https://startup.info/15-jobs-that-artificial-intelligence-robots-will-replace-and-15-that-wont/
