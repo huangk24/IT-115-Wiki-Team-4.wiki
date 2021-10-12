@@ -25,7 +25,7 @@ According to an article by **_Towards Data Science_**, there were 6 core problem
 
 **Activity Analysis:** Detect the movement of each customer to identify if they are trying to pick a particular item or return it back to the shell.
 
-_Created by Kai_
+_Created by **Kai Huang**_
 
 ## Sources:
 
