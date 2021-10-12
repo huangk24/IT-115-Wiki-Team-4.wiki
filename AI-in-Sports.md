@@ -1,16 +1,11 @@
 ## Introduction
 
-
-***
-
 Artificial Intelligence is rapidly evolving and changing the world as we know it. From self driving cars to machine learning, it can help the human race advance and create new technology at a staggering rate. Although it's effectiveness in sports isn't quite as useful or serious as it can help something like space travel, it is interesting to see nonetheless.
 
 ***
 
 
 ## AI Usage in Sports
-
-***
 
 The world of sports is full of statistics and this is something that can be automatically tracked using a combination of GPS and AI. Although stat tracking is obviously a nice thing to have automated, it isn't the only thing AI is capable of. The NBA is using a system called "_Connexion Kiosk_" which uses AI to help track player health and injuries. Golfers, on the other hand, have software called "_Arccos Caddie_" which can be a huge benefit as it can analyze wind strength and direction as well as give suggestions to which club is best for which situation.
 
@@ -30,9 +25,6 @@ Advertising and broadcasting can use AI assistance to determine the best camera 
 ***
 
 ## Conclusion
-
-***
-
 
 These examples are just scratching the surface of what we will be able to do with AI in sports. Sports journalism, advertising, training, scouting, etc., will only advance further as we discover more and more through AI. In the sports world where monetization and business is a priority, it will continue to grow. The prediction and tracking capabilities can exceed what humans are capable of on their own, as well as, automate those things allowing people to work on the next thing.
 
