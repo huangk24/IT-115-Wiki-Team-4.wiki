@@ -3,7 +3,7 @@
 
 ***
 
-Artificial Intelligence is rapidly evolving and changing the world as we know it. From self driving cars to machine learning, it can help the human race advance and create new technology at a staggering rate. Although it's use in sports isn't as useful or serious as it can help something like space travel, it is interesting to see nonetheless.
+Artificial Intelligence is rapidly evolving and changing the world as we know it. From self driving cars to machine learning, it can help the human race advance and create new technology at a staggering rate. Although it's effectiveness in sports isn't quite as useful or serious as it can help something like space travel, it is interesting to see nonetheless.
 
 ***
 
@@ -26,6 +26,8 @@ Scouting is useful in that AI can help predict the potential of players based on
 Perhaps the most important of these examples is player health and training. Using wearable technology, AI can help predict injuries based on player movements, fatigue, usages, and things like route running. This approach takes precautions with players health that weren't necessarily a priority in the past.
 
 Advertising and broadcasting can use AI assistance to determine the best camera angles, use viewer demographics to decide best advertisements, and help change live sports betting.
+
+These examples are just scratching the surface of what we will be able to do with AI in sports. Sports journalism, advertising, training, scouting, etc., will only advance further as we discover more and more through AI. In the sports world where monetization and business is a priority, it will continue to grow. The prediction and tracking capabilities can exceed what humans are capable of on their own, as well as, automate those things allowing people to work on the next thing.
 
 ***
 
