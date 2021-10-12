@@ -16,10 +16,10 @@ The world of sports is full of statistics and this is something that can be auto
 
 A few other quick examples of how AI is starting to change the world of sports are...
 
-* Scouting
-* Training Optimization
-* Health
-* Advertising
+*** Scouting**
+*** Training Optimization**
+*** Health**
+*** Advertising**
 
 Scouting is useful in that AI can help predict the potential of players based on history and similarities to other players as well as injury history and tracking on field movement.
 
@@ -35,6 +35,8 @@ Advertising and broadcasting can use AI assistance to determine the best camera 
 
 
 These examples are just scratching the surface of what we will be able to do with AI in sports. Sports journalism, advertising, training, scouting, etc., will only advance further as we discover more and more through AI. In the sports world where monetization and business is a priority, it will continue to grow. The prediction and tracking capabilities can exceed what humans are capable of on their own, as well as, automate those things allowing people to work on the next thing.
+
+_Written by Derek Fronczkewicz_
 
 ***
 
