@@ -12,7 +12,7 @@ Artificial Intelligence is rapidly evolving and changing the world as we know it
 
 ***
 
-The world of sports is full of statistics and this is something that can be automatically tracked using a combination of GPS and AI. Although stat tracking is obviously a nice thing to have automated, it isn't the only thing AI is capable of. The NBA is using a system called "Connexion Kiosk" which uses AI to help track player health and injuries. Golfers, on the other hand, have software called "Arccos Caddie" which can be a huge benefit as it can analyze wind strength and direction as well as give suggestions to which club is best for which situation.
+The world of sports is full of statistics and this is something that can be automatically tracked using a combination of GPS and AI. Although stat tracking is obviously a nice thing to have automated, it isn't the only thing AI is capable of. The NBA is using a system called "_Connexion Kiosk_" which uses AI to help track player health and injuries. Golfers, on the other hand, have software called "_Arccos Caddie_" which can be a huge benefit as it can analyze wind strength and direction as well as give suggestions to which club is best for which situation.
 
 A few other quick examples of how AI is starting to change the world of sports are...
 
