@@ -25,6 +25,8 @@ Within each simulation, the agent will explore the environment with through acti
 
 Credit assignment helps the AI develop a policy network. Policy network is where the AI uses probability to help determine what actions will help it acquire the greatest number of points. The more experience the AI has exploring the environment, the more sophisticated and complex the policy network becomes.
 
+![AI learning advanced techniques with Reinforcement Learning](https://thumbs.gfycat.com/TiredScratchyBat.webp)
+
 ## Problems
 
 Rising issues using this method of learning:
@@ -34,6 +36,8 @@ Rising issues using this method of learning:
 - **Exploration vs Exploitation**: The AI could use its knowledge to set a policy to maximize rewards, but the method may not be the optimal solution. Exploration can, eventually provide the most efficient policy in accomplishing the task but will require a ton of data sets to acquire the experience. ([PBS](https://youtu.be/nIgIv4IfJ6s))
 
 - **Scalability**: With new environments means new credit assignments and possibility of exploitation problems. Increase in variables in the environment the agent must keep track of, the more data the AI will need to create its complex policy network. ([Insights](https://youtu.be/JgvyzIkgxF0))
+
+![AI Exploits environment and never finishes the game but has high scores!](https://thumbs.gfycat.com/InfatuatedSinfulChinchilla.webp)
 
 # Conclusion
 
