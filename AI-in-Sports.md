@@ -4,7 +4,7 @@ Artificial Intelligence is rapidly evolving and changing the world as we know it
 
 ***
 
-![Sheldon Brown Hits Reggie Bush](https://www.google.com/url?sa=i&url=https%3A%2F%2Ffastphillysports.com%2Feagles-saints-flashback-watch-sheldon-browns-stunning-hit-on-reggie-bush%2F&psig=AOvVaw13tt95GdWBrjQVBM2O4Hub&ust=1634334093150000&source=images&cd=vfe&ved=0CAkQjRxqFwoTCJj5-I3vyvMCFQAAAAAdAAAAABAD)
+![Sheldon Brown Hits Reggie Bush](https://fastphillysports.com/wp-content/uploads/2015/10/brown-on-bush-620x350.jpg)
 
 ## AI Usage in Sports
 
