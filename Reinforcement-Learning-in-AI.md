@@ -19,7 +19,7 @@ There are two types of machine learning :
 Deepsence, an analytics company focusing on solutions using AI, used an AI to help identify which customers were about to cancel their subscription service (known as churn). They created an algorithm that could group similar people based on customer data. An unsupervised AI grouped the data that helped the company identify customers with a high churn rate.
 
 ## What is Reinforcement Learning in AI? 
-Reinforcement learning uses a gamified system to help reinforce the **agent** (AI) to perform a desired task (like walking or winning a game of pong). Points (positive or negative) are assigned to reward certain behaviors and provide feedback at the end of the simulation.
+Reinforcement learning uses a gamified system to help reinforce the **agent** (AI) to perform a desired task (like walking or winning a game of pong). Point values (positive or negative) are assigned to reward certain behaviors and actions in the environment.
 
 Within each simulation, the agent will explore the environment with through action (or current inputs known as state). In supervised learning, labels will explicitly tell the AI weather each current action (**state**) is correct, but with unsupervised learning there is no explicit ‘correct way’ in accomplishing the task. Once the AI has completed the task, a human reflects and assigns point values (**credit assignment**) based on certain game states that contributed towards completing the task.
 
@@ -37,7 +37,7 @@ Rising issues using this method of learning:
 
 # Conclusion
 
-Reinforcement learning mimics human learning mechanisms that help shape our current actions (state) and decision-making (policy) as humans. We gain feedback through experiencing the world through an array of positive and negative experiences (credit assignment). Like Ai’s in reinforcement learning, we could exploit our current situation for our benefit or explore the environment for a better policy at the cost of time. We are getting one step closer to developing an AI that can finally beat Allen Turing’s imitation game.
+Reinforcement learning mimics human learning mechanisms that help shape our current actions (state) and decision-making (policy) as humans. We gain feedback through experiencing the world through an array of positive and negative experiences (credit assignment). Like Ai’s in reinforcement learning, we could exploit our current situation for our benefit or explore the environment for a better policy at the cost of time. We are getting one step closer to developing an AI that can finally beat Alan Turing’s imitation game.
 
 ## Sources
 
