@@ -37,7 +37,7 @@ Rising issues using this method of learning:
 
 # Conclusion
 
-Reinforcement learning mimics human learning mechanisms that help shape our current actions (state) and decision-making (policy) as humans. We gain feedback through experiencing the world through an array of positive and negative experiences (credit assignment). Like Ai’s in reinforcement learning, we could exploit our current situation for our benefit or explore the environment for a better policy at the cost of time. We are getting one step closer to developing an AI that can finally beat Alan Turing’s imitation game.
+Reinforcement learning mimics human learning mechanisms that help shape our current actions (state) and decision-making (policy) as humans. We gain feedback through experiencing the world through an array of positive and negative experiences (credit assignment). Like Ai’s in reinforcement learning, we could exploit our current situation for our benefit or explore the environment for a better policy at the cost of time. We are getting one step closer to developing an AI that can finally beat Alan Turing’s [imitation game](https://en.wikipedia.org/wiki/Turing_test).
 
 ## Sources
 
