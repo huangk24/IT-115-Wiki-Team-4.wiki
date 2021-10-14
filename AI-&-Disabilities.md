@@ -17,6 +17,7 @@ Big companies, such as Microsoft for instance, are tackling the challenge and wa
 * with AI voice technology such as Echo, Google Home, and Alexa,
 * with voice systems that can learn the pronunciation and translate such as Voiceitt,
 * Gnosys: when Google translates for the Deaf and Mute community.
+![Gnosys](https://newzhook.com/wp-content/uploads/2019/12/app.jpeg)
 ### Independent in home living:
 * voice interaction devices such as Alexa that can help with alarm, lights, playing music, turning on appliances...
 ### Increase accessibility:
