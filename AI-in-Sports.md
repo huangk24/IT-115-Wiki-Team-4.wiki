@@ -6,6 +6,8 @@ Artificial Intelligence is rapidly evolving and changing the world as we know it
 
 ![Slay Interception](https://theeagleswire.usatoday.com/wp-content/uploads/sites/69/2021/10/Darius-Slay-interception-Sam-Darnold.jpg?w=1000&h=600&crop=1)
 
+***
+
 ## AI Usage in Sports
 
 The world of sports is full of statistics and this is something that can be automatically tracked using a combination of GPS and AI. Although stat tracking is obviously a nice thing to have automated, it isn't the only thing AI is capable of. The NBA is using a system called "_Connexion Kiosk_" which uses AI to help track player health and injuries. Golfers, on the other hand, have software called "_Arccos Caddie_" which can be a huge benefit as it can analyze wind strength and direction as well as give suggestions to which club is best for which situation.
