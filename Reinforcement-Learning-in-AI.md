@@ -1,5 +1,5 @@
 # Introduction
-Reinforcement learning is a new approach in machine learning that is helping shape the next generation of artificial intelligence. These techniques have been inspired by how humans shape their own decision-making models, through positive and negative experiences.
+Reinforcement learning is a new approach in machine learning that is helping shape the next generation of artificial intelligence(AI). These techniques have been inspired by how humans shape their own decision-making models, through positive and negative experiences.
 
 Before understanding the techniques used in reinforcement learning, we must understand machine learning and AI.
 
