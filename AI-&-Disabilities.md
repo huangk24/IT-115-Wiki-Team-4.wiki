@@ -21,7 +21,7 @@ Big companies, such as Microsoft for instance, are tackling the challenge and wa
 ### Independent in home living:
 * voice interaction devices such as Alexa that can help with alarm, lights, playing music, turning on appliances...
 ### Increase accessibility:
-* driveless cars.
+* driverless cars.
 
 Artificial Intelligence is implemented in our daily lives to (supposedly) make it easier, and for people with disabilities, it can definitely increase their communication, give them higher accessibility, and a more independent living situation with for instance "voice-operated technology" controlling houses to "turn on/off lights, regulates the heat or airconditioning, and even turns the stove on and off" ([Plat AI](https://plat.ai/blog/how-can-artificial-intelligence-help-people-with-disabilities)).
 
