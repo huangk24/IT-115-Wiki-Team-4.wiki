@@ -17,7 +17,7 @@ A few other quick examples of how AI is starting to change the world of sports a
 * **Scouting**
 * **Training Optimization**
 * **Health**
-* **Advertising**
+* **Journalism and Advertising**
 
 Scouting is useful in that AI can help predict the potential of players based on history and similarities to other players as well as injury history and tracking on field movement.
 
